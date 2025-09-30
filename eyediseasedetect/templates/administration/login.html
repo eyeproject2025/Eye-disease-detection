@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head><title>Login page</head></title>
+<body><center>
+<h2>Login</h2>
+<form method="post">
+    {% csrf_token %}
+<label for= "username">username:</label><br>
+<input type="text" id="username" name="username"><br><br>
+<label for="password">Password:</label><br>
+<input type="password" id="password" name="password"><br><br>
+<input type="submit" value="login">
+</center>
+</form>
+</body>
+</html>
